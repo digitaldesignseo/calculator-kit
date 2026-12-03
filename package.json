@@ -1,0 +1,10 @@
+{
+  "name": "calculator-kit",
+  "version": "1.0.0",
+  "description": "Dependency-free grams to cups and gold melt value helpers",
+  "main": "src/cooking.js",
+  "scripts": { "test": "node test/test.js" },
+  "keywords": ["grams to cups", "cooking", "baking", "gold", "melt value", "calculator"],
+  "homepage": "https://allincalculators.com/",
+  "license": "MIT"
+}
